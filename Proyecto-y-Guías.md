@@ -20,7 +20,7 @@ El proyecto genera un **FAT JAR** que incluye todas las dependencias.
 Para ejecutar la aplicación:
 ```bash
 java -jar Evidencia1.jar
-
+```
 
 ---
 
@@ -29,13 +29,14 @@ Aquí pones tutoriales rápidos: cómo instalar, usar y contribuir.
 
 Ejemplo:
 ```md
+```
 # Guías
 
 ## Instalación
 1. Clonar el repositorio:
    ```bash
    git clone https://github.com/usuario/Evidencia1.git
-
+```
 2. Abrir el proyecto en IntelliJ IDEA.
 
 3. Asegurarse de que existe la carpeta db/ (se crea automáticamente si no está).
