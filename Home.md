@@ -19,4 +19,12 @@ Toda la información se guarda en la carpeta `db/` con archivos CSV, lo que perm
 
 ## 📂 Estructura de la Documentación
 - 👉 [Acerca de](./Acerca-de): Explicación general y contexto del proyecto.  
-- 👉 [Proyecto](./Proyecto): D
+- 👉 [Proyecto](./Proyecto): Detalles técnicos, arquitectura, branches y dependencias.  
+- 👉 [Guías](./Guías): Pasos para instalar, ejecutar y contribuir al proyecto.  
+
+---
+
+## 🚀 Ejecución rápida
+Para correr el sistema desde el JAR compilado:
+```bash
+java -jar Evidencia1.jar
