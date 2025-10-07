@@ -8,4 +8,3 @@ Permite realizar las siguientes operaciones principales:
 - **Alta de paciente**: agregar pacientes con sus datos básicos.  
 - **Gestión de citas**: crear citas entre doctores y pacientes, y listarlas en cualquier momento.  
 
-La aplicación persiste la información en archivos CSV, organizados en la carpeta `db/`.  
