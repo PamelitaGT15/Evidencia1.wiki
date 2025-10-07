@@ -25,12 +25,6 @@ java -jar Evidencia1.jar
 ---
 
 ### 3. **Guías**
-Aquí pones tutoriales rápidos: cómo instalar, usar y contribuir.
-
-Ejemplo:
-```md
-```
-# Guías
 
 ## Instalación
 1. Clonar el repositorio:
